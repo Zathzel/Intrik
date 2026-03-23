@@ -936,4 +936,4 @@ export default function GameRoom({ roomId, nickname, pusherKey, pusherCluster }:
             `}} />
         </div>
     );
-}
+}  
